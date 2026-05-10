@@ -1,0 +1,78 @@
+body,
+textarea,
+select,
+input,
+button {
+  font-size: 12px;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.wrap-v1 {
+  width: 1100px;
+  margin: 0 auto;
+}
+
+.wrap-v2 {
+  width: 980px;
+  margin: 0 auto;
+}
+
+.sprite_01 {
+  background: url(../img/sprite_01.png) no-repeat 0 9999px;
+}
+
+.sprite_02 {
+  background: url(../img/sprite_02.png) no-repeat 0 9999px;
+}
+
+.sprite_cover {
+  background: url(../img/sprite_cover.png) no-repeat 0 9999px;
+}
+
+.sprite_icon {
+  background: url(../img/sprite_icon.png) no-repeat 0 9999px;
+}
+
+.sprite_icon2 {
+  background: url(../img/sprite_icon2.png) no-repeat 0 9999px;
+}
+
+.sprite_icon3 {
+  background: url(../img/sprite_icon3.png) no-repeat 0 9999px;
+}
+
+.sprite_button {
+  background: url(../img/sprite_button.png) no-repeat 0 9999px;
+}
+
+.sprite_button2 {
+  background: url(../img/sprite_button2.png) no-repeat 0 9999px;
+}
+
+.sprite_table {
+  background: url(../img/sprite_table.png) no-repeat 0 9999px;
+}
+
+.sprite_playbar {
+  background: url(../img/playbar_sprite.png) no-repeat 0 9999px;
+}
+
+.sprite_playlist {
+  background: url(../img/playlist_sprite.png) no-repeat 0 9999px;
+}
+
+.ant-message {
+  top: auto !important; /* 覆盖 antd 默认的 top: 8px */
+  bottom: 60px !important; /* 距离底部 80px */
+}
+
+/* 2. 仅仅修改内容框的视觉样式（背景、颜色），不要去动它的 position！ */
+.ant-message .ant-message-notice-content {
+  background-color: rgba(0, 0, 0, 0.7) !important; /* 强制半透明黑底 */
+  color: #fff !important; /* 强制白色文字 */
+
+  /* 额外优化：antd 默认白底会带有一点灰色的边框阴影，配黑底可能会有点奇怪，建议顺手去掉 */
+  box-shadow: none !important;
+}
